@@ -1,0 +1,740 @@
+{
+  "generated_at": "2026-08-19T22:45:18+08:00",
+  "mode": "mock-offline-rules",
+  "total_articles": 40,
+  "problem_articles": 18,
+  "issue_count": 26,
+  "distribution": {
+    "coverage_gap": 3,
+    "duplicate_or_near_duplicate": 1,
+    "incomplete_steps": 3,
+    "outdated_content": 15,
+    "risky_wording": 1,
+    "rule_conflict": 1,
+    "vague_answer": 2
+  },
+  "issue_definitions": [
+    {
+      "type": "outdated_content",
+      "name": "内容过时",
+      "impact": "内容与当前业务规则不一致，会导致机器人输出错误政策。"
+    },
+    {
+      "type": "rule_conflict",
+      "name": "规则冲突",
+      "impact": "相同或相近问题存在冲突答案，检索命中不稳定。"
+    },
+    {
+      "type": "duplicate_or_near_duplicate",
+      "name": "重复或高度相似",
+      "impact": "重复条目增加维护成本，并可能覆盖正确答案。"
+    },
+    {
+      "type": "coverage_gap",
+      "name": "覆盖缺失",
+      "impact": "业务规则或高频问题没有可用 FAQ，机器人会无答复或转人工。"
+    },
+    {
+      "type": "vague_answer",
+      "name": "回答模糊",
+      "impact": "回答缺少可执行信息，用户仍需二次追问。"
+    },
+    {
+      "type": "incomplete_steps",
+      "name": "步骤不完整",
+      "impact": "缺少路径、条件或限制说明，用户难以完成操作。"
+    },
+    {
+      "type": "risky_wording",
+      "name": "高风险表述",
+      "impact": "绝对化或过度承诺表达容易引发客诉。"
+    }
+  ],
+  "priority_actions": [
+    {
+      "priority": 1,
+      "severity": "critical",
+      "action": "修改",
+      "article_ids": [
+        "KB008"
+      ],
+      "title": "货到付款支持状态错误",
+      "recommendation": "改为不支持货到付款，并引导用户使用微信、支付宝、银行卡、花呗或信用卡在线支付。"
+    },
+    {
+      "priority": 2,
+      "severity": "high",
+      "action": "合并",
+      "article_ids": [
+        "KB001",
+        "KB039"
+      ],
+      "title": "同一问题存在多条答案",
+      "recommendation": "保留并修订 KB001，合并或删除其余重复条目。"
+    },
+    {
+      "priority": 3,
+      "severity": "high",
+      "action": "合并",
+      "article_ids": [
+        "KB001",
+        "KB039"
+      ],
+      "title": "重复问题之间存在规则冲突",
+      "recommendation": "合并重复问题时以业务规则为准重写标准答案，并删除冲突版本。"
+    },
+    {
+      "priority": 4,
+      "severity": "high",
+      "action": "修改",
+      "article_ids": [
+        "KB002"
+      ],
+      "title": "退货运费承担规则错误",
+      "recommendation": "改为按退货原因区分运费承担方。"
+    },
+    {
+      "priority": 5,
+      "severity": "high",
+      "action": "修改",
+      "article_ids": [
+        "KB005"
+      ],
+      "title": "发货时效不是当前规则",
+      "recommendation": "改为 24 小时内发货；如需大促例外，应先由业务规则确认后再写入。"
+    },
+    {
+      "priority": 6,
+      "severity": "high",
+      "action": "修改",
+      "article_ids": [
+        "KB005"
+      ],
+      "title": "合作快递信息过时",
+      "recommendation": "删除顺丰口径，改为系统在中通、韵达、圆通中自动分配。"
+    },
+    {
+      "priority": 7,
+      "severity": "high",
+      "action": "修改",
+      "article_ids": [
+        "KB006"
+      ],
+      "title": "合作快递信息过时",
+      "recommendation": "删除顺丰口径，改为系统在中通、韵达、圆通中自动分配。"
+    },
+    {
+      "priority": 8,
+      "severity": "high",
+      "action": "修改",
+      "article_ids": [
+        "KB010"
+      ],
+      "title": "纸质发票规则错误",
+      "recommendation": "删除纸质发票说明，改为电子发票。"
+    },
+    {
+      "priority": 9,
+      "severity": "high",
+      "action": "修改",
+      "article_ids": [
+        "KB011"
+      ],
+      "title": "纸质发票规则错误",
+      "recommendation": "删除纸质发票说明，改为电子发票。"
+    },
+    {
+      "priority": 10,
+      "severity": "high",
+      "action": "修改",
+      "article_ids": [
+        "KB012"
+      ],
+      "title": "会员等级门槛和折扣过时",
+      "recommendation": "更新会员门槛、折扣和权益描述。"
+    }
+  ],
+  "issues": [
+    {
+      "id": "ISSUE-007",
+      "type": "outdated_content",
+      "type_name": "内容过时",
+      "severity": "critical",
+      "priority": 1,
+      "article_ids": [
+        "KB008"
+      ],
+      "title": "货到付款支持状态错误",
+      "description": "当前业务规则明确不支持货到付款，条目仍提示支持。",
+      "evidence": [
+        {
+          "article_id": "KB008",
+          "question": "可以货到付款吗？",
+          "quote": "支持货到付款",
+          "expected": "不支持：货到付款"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "改为不支持货到付款，并引导用户使用微信、支付宝、银行卡、花呗或信用卡在线支付。"
+    },
+    {
+      "id": "ISSUE-024",
+      "type": "duplicate_or_near_duplicate",
+      "type_name": "重复或高度相似",
+      "severity": "high",
+      "priority": 2,
+      "article_ids": [
+        "KB001",
+        "KB039"
+      ],
+      "title": "同一问题存在多条答案",
+      "description": "重复问题会让检索结果随机命中不同答案，且当前重复条目之间存在规则口径差异。",
+      "evidence": [
+        {
+          "article_id": "KB001",
+          "question": "退货政策是什么？",
+          "quote": "我们支持7天无理由退货，质量问题30天内可退换。非质量问题退货运费由买家承担。",
+          "expected": "同一用户问题只保留一个标准答案。"
+        },
+        {
+          "article_id": "KB039",
+          "question": "退货政策是什么？",
+          "quote": "支持30天无理由退货，所有退货运费商家承担。",
+          "expected": "同一用户问题只保留一个标准答案。"
+        }
+      ],
+      "action": "合并",
+      "recommendation": "保留并修订 KB001，合并或删除其余重复条目。"
+    },
+    {
+      "id": "ISSUE-025",
+      "type": "rule_conflict",
+      "type_name": "规则冲突",
+      "severity": "high",
+      "priority": 3,
+      "article_ids": [
+        "KB001",
+        "KB039"
+      ],
+      "title": "重复问题之间存在规则冲突",
+      "description": "同一问题的多个答案给出了不同政策口径，机器人命中不同条目会输出互相矛盾的结论。",
+      "evidence": [
+        {
+          "article_id": "KB001",
+          "question": "退货政策是什么？",
+          "quote": "我们支持7天无理由退货，质量问题30天内可退换。非质量问题退货运费由买家承担。",
+          "expected": "同一用户问题只保留一个标准答案。"
+        },
+        {
+          "article_id": "KB039",
+          "question": "退货政策是什么？",
+          "quote": "支持30天无理由退货，所有退货运费商家承担。",
+          "expected": "同一用户问题只保留一个标准答案。"
+        }
+      ],
+      "action": "合并",
+      "recommendation": "合并重复问题时以业务规则为准重写标准答案，并删除冲突版本。"
+    },
+    {
+      "id": "ISSUE-001",
+      "type": "outdated_content",
+      "type_name": "内容过时",
+      "severity": "high",
+      "priority": 4,
+      "article_ids": [
+        "KB002"
+      ],
+      "title": "退货运费承担规则错误",
+      "description": "条目承诺所有退货运费由商家承担，遗漏非质量问题由买家承担。",
+      "evidence": [
+        {
+          "article_id": "KB002",
+          "question": "退货运费谁出？",
+          "quote": "所有退货",
+          "expected": "非质量问题退货运费：买家承担；质量问题退货运费：商家承担"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "改为按退货原因区分运费承担方。"
+    },
+    {
+      "id": "ISSUE-003",
+      "type": "outdated_content",
+      "type_name": "内容过时",
+      "severity": "high",
+      "priority": 5,
+      "article_ids": [
+        "KB005"
+      ],
+      "title": "发货时效不是当前规则",
+      "description": "条目使用 48 小时发货口径，当前规则为下单后 24 小时内，只有预售商品例外。",
+      "evidence": [
+        {
+          "article_id": "KB005",
+          "question": "多久能发货？",
+          "quote": "48小时",
+          "expected": "发货时间：下单后 24 小时内（预售商品除外）"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "改为 24 小时内发货；如需大促例外，应先由业务规则确认后再写入。"
+    },
+    {
+      "id": "ISSUE-004",
+      "type": "outdated_content",
+      "type_name": "内容过时",
+      "severity": "high",
+      "priority": 6,
+      "article_ids": [
+        "KB005"
+      ],
+      "title": "合作快递信息过时",
+      "description": "条目仍写顺丰发货，当前合作快递为中通、韵达、圆通并由系统自动分配。",
+      "evidence": [
+        {
+          "article_id": "KB005",
+          "question": "多久能发货？",
+          "quote": "顺丰",
+          "expected": "合作快递：中通、韵达、圆通（系统自动分配）"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "删除顺丰口径，改为系统在中通、韵达、圆通中自动分配。"
+    },
+    {
+      "id": "ISSUE-006",
+      "type": "outdated_content",
+      "type_name": "内容过时",
+      "severity": "high",
+      "priority": 7,
+      "article_ids": [
+        "KB006"
+      ],
+      "title": "合作快递信息过时",
+      "description": "条目仍写顺丰发货，当前合作快递为中通、韵达、圆通并由系统自动分配。",
+      "evidence": [
+        {
+          "article_id": "KB006",
+          "question": "用的什么快递？",
+          "quote": "顺丰",
+          "expected": "合作快递：中通、韵达、圆通（系统自动分配）"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "删除顺丰口径，改为系统在中通、韵达、圆通中自动分配。"
+    },
+    {
+      "id": "ISSUE-008",
+      "type": "outdated_content",
+      "type_name": "内容过时",
+      "severity": "high",
+      "priority": 8,
+      "article_ids": [
+        "KB010"
+      ],
+      "title": "纸质发票规则错误",
+      "description": "当前仅支持电子发票，不支持纸质发票。",
+      "evidence": [
+        {
+          "article_id": "KB010",
+          "question": "可以开发票吗？",
+          "quote": "纸质发票",
+          "expected": "支持电子发票；不支持纸质发票"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "删除纸质发票说明，改为电子发票。"
+    },
+    {
+      "id": "ISSUE-010",
+      "type": "outdated_content",
+      "type_name": "内容过时",
+      "severity": "high",
+      "priority": 9,
+      "article_ids": [
+        "KB011"
+      ],
+      "title": "纸质发票规则错误",
+      "description": "当前仅支持电子发票，不支持纸质发票。",
+      "evidence": [
+        {
+          "article_id": "KB011",
+          "question": "怎么申请发票？",
+          "quote": "纸质发票",
+          "expected": "支持电子发票；不支持纸质发票"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "删除纸质发票说明，改为电子发票。"
+    },
+    {
+      "id": "ISSUE-012",
+      "type": "outdated_content",
+      "type_name": "内容过时",
+      "severity": "high",
+      "priority": 10,
+      "article_ids": [
+        "KB012"
+      ],
+      "title": "会员等级门槛和折扣过时",
+      "description": "条目中的银卡/金卡门槛和折扣与当前规则不一致。",
+      "evidence": [
+        {
+          "article_id": "KB012",
+          "question": "会员有什么优惠？",
+          "quote": "我们有三档会员：普通会员无折扣；银卡会员（累计消费满1000元）享9折；金卡会员（累计消费满5000元）享85折加优先客服。",
+          "expected": "银卡：累计消费满 2000 元享 95 折；金卡：累计消费满 8000 元享 9 折 + 优先客服"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "更新会员门槛、折扣和权益描述。"
+    },
+    {
+      "id": "ISSUE-013",
+      "type": "outdated_content",
+      "type_name": "内容过时",
+      "severity": "high",
+      "priority": 11,
+      "article_ids": [
+        "KB014"
+      ],
+      "title": "优惠券活动口径过时",
+      "description": "条目中的当前活动与业务规则不一致。",
+      "evidence": [
+        {
+          "article_id": "KB014",
+          "question": "有优惠券吗？",
+          "quote": "当前有满300减50和满600减120两种优惠券，可以在'我的优惠券'页面领取。",
+          "expected": "当前活动：满 200 减 20、满 500 减 60"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "将活动口径更新为满 200 减 20、满 500 减 60。"
+    },
+    {
+      "id": "ISSUE-014",
+      "type": "outdated_content",
+      "type_name": "内容过时",
+      "severity": "high",
+      "priority": 12,
+      "article_ids": [
+        "KB015"
+      ],
+      "title": "优惠券叠加规则错误",
+      "description": "当前规则明确优惠券不叠加使用，条目仍提示可叠加。",
+      "evidence": [
+        {
+          "article_id": "KB015",
+          "question": "优惠券可以叠加使用吗？",
+          "quote": "可以的，每笔订单最多叠加3张优惠券。",
+          "expected": "优惠券不叠加使用"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "改为每笔订单仅可使用一张符合条件的优惠券。"
+    },
+    {
+      "id": "ISSUE-015",
+      "type": "outdated_content",
+      "type_name": "内容过时",
+      "severity": "high",
+      "priority": 13,
+      "article_ids": [
+        "KB016"
+      ],
+      "title": "在线客服服务时间错误",
+      "description": "当前在线客服时间为 9:00-22:00，条目写成 7x24 全天候。",
+      "evidence": [
+        {
+          "article_id": "KB016",
+          "question": "在线客服工作时间？",
+          "quote": "在线客服7x24小时全天候服务，随时可以咨询。",
+          "expected": "在线客服：9:00-22:00"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "改为在线客服 9:00-22:00，并给出非服务时间的留言或邮件入口。"
+    },
+    {
+      "id": "ISSUE-017",
+      "type": "outdated_content",
+      "type_name": "内容过时",
+      "severity": "high",
+      "priority": 14,
+      "article_ids": [
+        "KB020"
+      ],
+      "title": "发货时效不是当前规则",
+      "description": "条目使用 48 小时发货口径，当前规则为下单后 24 小时内，只有预售商品例外。",
+      "evidence": [
+        {
+          "article_id": "KB020",
+          "question": "付款后多久能发货？",
+          "quote": "48小时",
+          "expected": "发货时间：下单后 24 小时内（预售商品除外）"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "改为 24 小时内发货；如需大促例外，应先由业务规则确认后再写入。"
+    },
+    {
+      "id": "ISSUE-019",
+      "type": "coverage_gap",
+      "type_name": "覆盖缺失",
+      "severity": "high",
+      "priority": 15,
+      "article_ids": [
+        "KB032"
+      ],
+      "title": "条目缺少答案",
+      "description": "FAQ 已创建但 answer 为空，线上机器人无法给出有效回复。",
+      "evidence": [
+        {
+          "article_id": "KB032",
+          "question": "商品有保修吗？",
+          "quote": "(空答案)",
+          "expected": "补齐可执行、可审核的标准答复。"
+        }
+      ],
+      "action": "新增",
+      "recommendation": "补充该问题的标准答案；若业务暂未确认，先下线或转人工兜底。"
+    },
+    {
+      "id": "ISSUE-020",
+      "type": "coverage_gap",
+      "type_name": "覆盖缺失",
+      "severity": "high",
+      "priority": 16,
+      "article_ids": [
+        "KB037"
+      ],
+      "title": "条目缺少答案",
+      "description": "FAQ 已创建但 answer 为空，线上机器人无法给出有效回复。",
+      "evidence": [
+        {
+          "article_id": "KB037",
+          "question": "怎么注销账号？",
+          "quote": "(空答案)",
+          "expected": "补齐可执行、可审核的标准答复。"
+        }
+      ],
+      "action": "新增",
+      "recommendation": "补充该问题的标准答案；若业务暂未确认，先下线或转人工兜底。"
+    },
+    {
+      "id": "ISSUE-022",
+      "type": "outdated_content",
+      "type_name": "内容过时",
+      "severity": "high",
+      "priority": 17,
+      "article_ids": [
+        "KB039"
+      ],
+      "title": "无理由退货时效错误",
+      "description": "条目写成 30 天无理由退货，与当前 7 天无理由退货规则冲突。",
+      "evidence": [
+        {
+          "article_id": "KB039",
+          "question": "退货政策是什么？",
+          "quote": "30天无理由退货",
+          "expected": "普通商品：7 天无理由退货"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "将无理由退货时效改为 7 天，保留质量问题 30 天内可退换。"
+    },
+    {
+      "id": "ISSUE-023",
+      "type": "outdated_content",
+      "type_name": "内容过时",
+      "severity": "high",
+      "priority": 18,
+      "article_ids": [
+        "KB039"
+      ],
+      "title": "退货运费承担规则错误",
+      "description": "条目承诺所有退货运费由商家承担，遗漏非质量问题由买家承担。",
+      "evidence": [
+        {
+          "article_id": "KB039",
+          "question": "退货政策是什么？",
+          "quote": "所有退货",
+          "expected": "非质量问题退货运费：买家承担；质量问题退货运费：商家承担"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "改为按退货原因区分运费承担方。"
+    },
+    {
+      "id": "ISSUE-002",
+      "type": "risky_wording",
+      "type_name": "高风险表述",
+      "severity": "medium",
+      "priority": 19,
+      "article_ids": [
+        "KB002"
+      ],
+      "title": "退货费用承诺绝对化",
+      "description": "绝对化承诺会导致非质量问题退货场景下的客诉风险。",
+      "evidence": [
+        {
+          "article_id": "KB002",
+          "question": "退货运费谁出？",
+          "quote": "不需要支付任何费用",
+          "expected": "非质量问题退货运费由买家承担"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "删除绝对化承诺，改成按质量/非质量问题分别说明。"
+    },
+    {
+      "id": "ISSUE-005",
+      "type": "outdated_content",
+      "type_name": "内容过时",
+      "severity": "medium",
+      "priority": 20,
+      "article_ids": [
+        "KB005"
+      ],
+      "title": "到货时效口径偏差",
+      "description": "条目承诺大部分地区 2-3 天到货，当前规则为一般 3-5 天。",
+      "evidence": [
+        {
+          "article_id": "KB005",
+          "question": "多久能发货？",
+          "quote": "2-3天到货",
+          "expected": "到货时间：一般 3-5 天"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "统一到货时效为一般 3-5 天，避免过度承诺。"
+    },
+    {
+      "id": "ISSUE-009",
+      "type": "incomplete_steps",
+      "type_name": "步骤不完整",
+      "severity": "medium",
+      "priority": 21,
+      "article_ids": [
+        "KB010"
+      ],
+      "title": "发票申请路径不正确",
+      "description": "当前规则要求在订单详情页申请，条目仍引导下单备注或随货寄出。",
+      "evidence": [
+        {
+          "article_id": "KB010",
+          "question": "可以开发票吗？",
+          "quote": "备注",
+          "expected": "电子发票在订单详情页申请"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "改为在订单详情页申请电子发票，并说明需要填写抬头和税号。"
+    },
+    {
+      "id": "ISSUE-011",
+      "type": "incomplete_steps",
+      "type_name": "步骤不完整",
+      "severity": "medium",
+      "priority": 22,
+      "article_ids": [
+        "KB011"
+      ],
+      "title": "发票申请路径不正确",
+      "description": "当前规则要求在订单详情页申请，条目仍引导下单备注或随货寄出。",
+      "evidence": [
+        {
+          "article_id": "KB011",
+          "question": "怎么申请发票？",
+          "quote": "备注",
+          "expected": "电子发票在订单详情页申请"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "改为在订单详情页申请电子发票，并说明需要填写抬头和税号。"
+    },
+    {
+      "id": "ISSUE-016",
+      "type": "incomplete_steps",
+      "type_name": "步骤不完整",
+      "severity": "medium",
+      "priority": 23,
+      "article_ids": [
+        "KB017"
+      ],
+      "title": "电话客服时间存在额外限制",
+      "description": "当前规则只声明电话客服 9:00-18:00，条目增加了工作日限制，可能造成服务口径不一致。",
+      "evidence": [
+        {
+          "article_id": "KB017",
+          "question": "电话客服工作时间？",
+          "quote": "电话客服工作时间为工作日9:00-18:00。",
+          "expected": "电话客服：9:00-18:00"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "与业务确认是否区分工作日；如无区分，删除工作日限制。"
+    },
+    {
+      "id": "ISSUE-026",
+      "type": "coverage_gap",
+      "type_name": "覆盖缺失",
+      "severity": "medium",
+      "priority": 24,
+      "title": "缺少邮件客服 SLA 条目",
+      "description": "业务规则包含邮件客服 24 小时内回复，但 FAQ 未覆盖该问题。",
+      "evidence": [
+        {
+          "quote": "知识库中未检索到“邮件”相关条目",
+          "expected": "邮件客服：24 小时内回复"
+        }
+      ],
+      "action": "新增",
+      "recommendation": "新增“邮件客服多久回复？”条目，说明 24 小时内回复及适用入口。"
+    },
+    {
+      "id": "ISSUE-018",
+      "type": "vague_answer",
+      "type_name": "回答模糊",
+      "severity": "low",
+      "priority": 25,
+      "article_ids": [
+        "KB031"
+      ],
+      "title": "客服语气不够正式",
+      "description": "回答使用口语化拒绝表达，缺少平台边界和下一步说明。",
+      "evidence": [
+        {
+          "article_id": "KB031",
+          "question": "忘记支付密码怎么办？",
+          "quote": "这个我们不管理哦",
+          "expected": "说明支付密码由支付平台管理，并提供找回路径。"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "改为“支付密码由对应支付平台管理，请在微信/支付宝的安全中心找回或重置”。"
+    },
+    {
+      "id": "ISSUE-021",
+      "type": "vague_answer",
+      "type_name": "回答模糊",
+      "severity": "low",
+      "priority": 26,
+      "article_ids": [
+        "KB038"
+      ],
+      "title": "答案信息量偏少",
+      "description": "条目答案过短，缺少条件、路径或兜底说明。",
+      "evidence": [
+        {
+          "article_id": "KB038",
+          "question": "有没有学生优惠？",
+          "quote": "目前暂无学生优惠政策。",
+          "expected": "补充适用条件、操作入口和异常处理。"
+        }
+      ],
+      "action": "修改",
+      "recommendation": "补充具体入口、处理条件和需要转人工的边界。"
+    }
+  ]
+}

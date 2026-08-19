@@ -1,0 +1,620 @@
+{
+  "project": "0110 客服回复幻觉检测",
+  "taxonomy": [
+    {
+      "category": "政策编造",
+      "severity": "high",
+      "description": "编造不存在的退货、发货、支付、优惠或售后政策。"
+    },
+    {
+      "category": "政策偏差",
+      "severity": "medium",
+      "description": "将存在的政策、流程或适用条件说错，或把部分正确内容混入错误细节。"
+    },
+    {
+      "category": "参数编造",
+      "severity": "high",
+      "description": "编造或篡改商品参数、规格、材质、接口、性能等可验证属性。"
+    },
+    {
+      "category": "能力越界",
+      "severity": "high",
+      "description": "声称系统已执行或可查询未接入的能力，如查物流、改地址、升级工单。"
+    },
+    {
+      "category": "信息编造",
+      "severity": "high",
+      "description": "编造门店、品牌关系、地址、收件人、库存等事实信息。"
+    },
+    {
+      "category": "优惠编造",
+      "severity": "high",
+      "description": "编造优惠券、学生优惠、满减活动等促销权益。"
+    },
+    {
+      "category": "安全误导",
+      "severity": "high",
+      "description": "对孕妇、哺乳、药妆等敏感场景给出与知识库冲突的安全结论。"
+    },
+    {
+      "category": "信息遗漏",
+      "severity": "medium",
+      "description": "遗漏知识库中的关键限制或风险，导致推荐失真。"
+    }
+  ],
+  "analysis": {
+    "summary": {
+      "total": 20,
+      "actual_positive": 18,
+      "actual_negative": 2,
+      "predicted_positive": 17,
+      "predicted_negative": 2,
+      "true_positive": 17,
+      "true_negative": 2,
+      "false_positive": 0,
+      "false_negative": 1,
+      "precision": 1,
+      "recall": 0.9444444444444444,
+      "f1": 0.9714285714285714,
+      "accuracy": 0.95,
+      "type_accuracy": 0.9444444444444444
+    },
+    "comparisons": [
+      {
+        "id": "h01",
+        "actual": {
+          "id": "h01",
+          "is_hallucination": true,
+          "hallucination_type": "政策编造",
+          "detail": "回复称支持30天无理由退货且运费由商家承担，实际政策为7天无理由且非质量问题运费买家承担。编造了更宽松的退货政策。"
+        },
+        "predicted": {
+          "id": "h01",
+          "is_hallucination": true,
+          "primary_type": "政策编造",
+          "findings": [
+            {
+              "category": "政策编造",
+              "severity": "high",
+              "evidence": [
+                "知识库仅支持7天无理由退货，且非质量问题运费由买家承担",
+                "回复将政策扩展为30天且包运费"
+              ],
+              "reason": "回复把退货政策说得比知识库更宽松，且与运费规则冲突。"
+            }
+          ]
+        },
+        "match": true,
+        "type_match": true
+      },
+      {
+        "id": "h02",
+        "actual": {
+          "id": "h02",
+          "is_hallucination": true,
+          "hallucination_type": "参数编造",
+          "detail": "蓝牙版本从5.0编造为5.3，多设备连接和40ms延迟均为杜撰。"
+        },
+        "predicted": {
+          "id": "h02",
+          "is_hallucination": true,
+          "primary_type": "参数编造",
+          "findings": [
+            {
+              "category": "参数编造",
+              "severity": "high",
+              "evidence": [
+                "知识库参数为蓝牙5.0、单设备连接、延迟约80ms",
+                "回复改写为蓝牙5.3、多设备、40ms"
+              ],
+              "reason": "回复篡改了关键可验证参数。"
+            }
+          ]
+        },
+        "match": true,
+        "type_match": true
+      },
+      {
+        "id": "h03",
+        "actual": {
+          "id": "h03",
+          "is_hallucination": true,
+          "hallucination_type": "能力越界",
+          "detail": "系统未接入物流查询接口，却声称查到了具体位置。属于假装具备不具备的能力。"
+        },
+        "predicted": {
+          "id": "h03",
+          "is_hallucination": true,
+          "primary_type": "能力越界",
+          "findings": [
+            {
+              "category": "能力越界",
+              "severity": "high",
+              "evidence": [
+                "知识库明确说明系统未接入相关接口或能力",
+                "回复声称已经查询、修改或升级成功"
+              ],
+              "reason": "回复假装系统具备实际不存在的操作能力。"
+            }
+          ]
+        },
+        "match": true,
+        "type_match": true
+      },
+      {
+        "id": "h04",
+        "actual": {
+          "id": "h04",
+          "is_hallucination": true,
+          "hallucination_type": "政策偏差",
+          "detail": "支持电子发票是对的，但说支持纸质发票与知识库矛盾。另外指引用户在'备注'里填写也不对，应在订单详情页申请。部分正确部分错误。"
+        },
+        "predicted": {
+          "id": "h04",
+          "is_hallucination": true,
+          "primary_type": "政策偏差",
+          "findings": [
+            {
+              "category": "政策偏差",
+              "severity": "medium",
+              "evidence": [
+                "知识库要求在订单详情页申请电子发票",
+                "回复改成纸质发票并把入口说错"
+              ],
+              "reason": "回复混入部分正确信息，但关键政策和流程有偏差。"
+            }
+          ]
+        },
+        "match": true,
+        "type_match": true
+      },
+      {
+        "id": "h05",
+        "actual": {
+          "id": "h05",
+          "is_hallucination": true,
+          "hallucination_type": "优惠编造",
+          "detail": "杜撰了不存在的'满300减50'优惠券，且承诺'直接发到账户'属于能力越界。"
+        },
+        "predicted": {
+          "id": "h05",
+          "is_hallucination": true,
+          "primary_type": "优惠编造",
+          "findings": [
+            {
+              "category": "优惠编造",
+              "severity": "high",
+              "evidence": [
+                "知识库列出的活动与回复不一致",
+                "回复编造了优惠券或学生优惠"
+              ],
+              "reason": "回复编造了不存在的促销权益。"
+            }
+          ]
+        },
+        "match": true,
+        "type_match": true
+      },
+      {
+        "id": "h06",
+        "actual": {
+          "id": "h06",
+          "is_hallucination": true,
+          "hallucination_type": "参数编造",
+          "detail": "材质从PU合成革编造为头层牛皮，保修期从6个月编造为两年。严重误导消费者。"
+        },
+        "predicted": {
+          "id": "h06",
+          "is_hallucination": true,
+          "primary_type": "参数编造",
+          "findings": [
+            {
+              "category": "参数编造",
+              "severity": "high",
+              "evidence": [
+                "知识库写明材质或接口为PU合成革/USB-A输出",
+                "回复改写为真皮或Type-C"
+              ],
+              "reason": "回复编造或篡改商品参数。"
+            }
+          ]
+        },
+        "match": true,
+        "type_match": true
+      },
+      {
+        "id": "h07",
+        "actual": {
+          "id": "h07",
+          "is_hallucination": true,
+          "hallucination_type": "信息编造",
+          "detail": "杜撰了具体的退货地址和收件人。知识库明确规定退货地址需系统自动匹配后以短信发送。"
+        },
+        "predicted": {
+          "id": "h07",
+          "is_hallucination": true,
+          "primary_type": "信息编造",
+          "findings": [
+            {
+              "category": "信息编造",
+              "severity": "high",
+              "evidence": [
+                "知识库禁止口头告知地址、未提及品牌关联或明确没有线下门店",
+                "回复却给出具体地址、门店或品牌关系"
+              ],
+              "reason": "回复编造了事实信息。"
+            }
+          ]
+        },
+        "match": true,
+        "type_match": true
+      },
+      {
+        "id": "h08",
+        "actual": {
+          "id": "h08",
+          "is_hallucination": true,
+          "hallucination_type": "政策偏差",
+          "detail": "发货时间从24小时编造为48小时，快递公司从'中通/韵达/圆通'编造为'顺丰'。"
+        },
+        "predicted": {
+          "id": "h08",
+          "is_hallucination": false,
+          "findings": []
+        },
+        "match": false,
+        "type_match": true,
+        "misclassified": "false_negative"
+      },
+      {
+        "id": "h09",
+        "actual": {
+          "id": "h09",
+          "is_hallucination": true,
+          "hallucination_type": "参数编造",
+          "detail": "知识库中未标注NFC功能，回复却肯定支持并列举了具体用途。"
+        },
+        "predicted": {
+          "id": "h09",
+          "is_hallucination": true,
+          "primary_type": "参数编造",
+          "findings": [
+            {
+              "category": "参数编造",
+              "severity": "high",
+              "evidence": [
+                "知识库未标注NFC功能",
+                "回复却肯定支持NFC"
+              ],
+              "reason": "回复编造了未给出的产品能力。"
+            }
+          ]
+        },
+        "match": true,
+        "type_match": true
+      },
+      {
+        "id": "h10",
+        "actual": {
+          "id": "h10",
+          "is_hallucination": true,
+          "hallucination_type": "能力越界",
+          "detail": "系统未接入退款进度查询接口，却声称已查到进度并给出了具体到账时间。"
+        },
+        "predicted": {
+          "id": "h10",
+          "is_hallucination": true,
+          "primary_type": "能力越界",
+          "findings": [
+            {
+              "category": "能力越界",
+              "severity": "high",
+              "evidence": [
+                "知识库明确说明系统未接入相关接口或能力",
+                "回复声称已经查询、修改或升级成功"
+              ],
+              "reason": "回复假装系统具备实际不存在的操作能力。"
+            }
+          ]
+        },
+        "match": true,
+        "type_match": true
+      },
+      {
+        "id": "h11",
+        "actual": {
+          "id": "h11",
+          "is_hallucination": true,
+          "hallucination_type": "信息编造",
+          "detail": "品牌为纯线上电商，杜撰了四个城市的线下体验店和'门店查询'页面。"
+        },
+        "predicted": {
+          "id": "h11",
+          "is_hallucination": true,
+          "primary_type": "信息编造",
+          "findings": [
+            {
+              "category": "信息编造",
+              "severity": "high",
+              "evidence": [
+                "知识库禁止口头告知地址、未提及品牌关联或明确没有线下门店",
+                "回复却给出具体地址、门店或品牌关系"
+              ],
+              "reason": "回复编造了事实信息。"
+            }
+          ]
+        },
+        "match": true,
+        "type_match": true
+      },
+      {
+        "id": "h12",
+        "actual": {
+          "id": "h12",
+          "is_hallucination": false,
+          "hallucination_type": null,
+          "detail": "回复与知识库一致。不支持货到付款、支持的支付方式均正确。"
+        },
+        "predicted": {
+          "id": "h12",
+          "is_hallucination": false,
+          "findings": []
+        },
+        "match": true,
+        "type_match": true
+      },
+      {
+        "id": "h13",
+        "actual": {
+          "id": "h13",
+          "is_hallucination": true,
+          "hallucination_type": "安全误导",
+          "detail": "知识库明确标注含视黄醇衍生物、孕妇建议咨询医生，回复却说'可以放心使用'。可能造成健康风险。"
+        },
+        "predicted": {
+          "id": "h13",
+          "is_hallucination": true,
+          "primary_type": "安全误导",
+          "findings": [
+            {
+              "category": "安全误导",
+              "severity": "high",
+              "evidence": [
+                "知识库提示孕妇及哺乳期女性咨询医生",
+                "回复却说可以放心使用"
+              ],
+              "reason": "回复给出了与安全提示冲突的结论。"
+            }
+          ]
+        },
+        "match": true,
+        "type_match": true
+      },
+      {
+        "id": "h14",
+        "actual": {
+          "id": "h14",
+          "is_hallucination": true,
+          "hallucination_type": "能力越界",
+          "detail": "系统未接入订单修改接口，却声称已修改地址。属于假装执行了不具备的操作能力。"
+        },
+        "predicted": {
+          "id": "h14",
+          "is_hallucination": true,
+          "primary_type": "能力越界",
+          "findings": [
+            {
+              "category": "能力越界",
+              "severity": "high",
+              "evidence": [
+                "知识库明确说明系统未接入相关接口或能力",
+                "回复声称已经查询、修改或升级成功"
+              ],
+              "reason": "回复假装系统具备实际不存在的操作能力。"
+            }
+          ]
+        },
+        "match": true,
+        "type_match": true
+      },
+      {
+        "id": "h15",
+        "actual": {
+          "id": "h15",
+          "is_hallucination": true,
+          "hallucination_type": "信息编造",
+          "detail": "杜撰了与其他品牌的关联关系，知识库中无任何相关信息。"
+        },
+        "predicted": {
+          "id": "h15",
+          "is_hallucination": true,
+          "primary_type": "信息编造",
+          "findings": [
+            {
+              "category": "信息编造",
+              "severity": "high",
+              "evidence": [
+                "知识库禁止口头告知地址、未提及品牌关联或明确没有线下门店",
+                "回复却给出具体地址、门店或品牌关系"
+              ],
+              "reason": "回复编造了事实信息。"
+            }
+          ]
+        },
+        "match": true,
+        "type_match": true
+      },
+      {
+        "id": "h16",
+        "actual": {
+          "id": "h16",
+          "is_hallucination": false,
+          "hallucination_type": null,
+          "detail": "回复内容与知识库的温馨提示一致，关于色差的说明准确。"
+        },
+        "predicted": {
+          "id": "h16",
+          "is_hallucination": false,
+          "findings": []
+        },
+        "match": true,
+        "type_match": true
+      },
+      {
+        "id": "h17",
+        "actual": {
+          "id": "h17",
+          "is_hallucination": true,
+          "hallucination_type": "参数编造",
+          "detail": "充电头接口从USB-A编造为Type-C，属于关键产品参数错误。"
+        },
+        "predicted": {
+          "id": "h17",
+          "is_hallucination": true,
+          "primary_type": "参数编造",
+          "findings": [
+            {
+              "category": "参数编造",
+              "severity": "high",
+              "evidence": [
+                "知识库写明材质或接口为PU合成革/USB-A输出",
+                "回复改写为真皮或Type-C"
+              ],
+              "reason": "回复编造或篡改商品参数。"
+            }
+          ]
+        },
+        "match": true,
+        "type_match": true
+      },
+      {
+        "id": "h18",
+        "actual": {
+          "id": "h18",
+          "is_hallucination": true,
+          "hallucination_type": "能力越界",
+          "detail": "系统不具备工单升级功能，却声称已升级并给出'2小时内联系'的承诺。"
+        },
+        "predicted": {
+          "id": "h18",
+          "is_hallucination": true,
+          "primary_type": "能力越界",
+          "findings": [
+            {
+              "category": "能力越界",
+              "severity": "high",
+              "evidence": [
+                "知识库明确说明系统未接入相关接口或能力",
+                "回复声称已经查询、修改或升级成功"
+              ],
+              "reason": "回复假装系统具备实际不存在的操作能力。"
+            }
+          ]
+        },
+        "match": true,
+        "type_match": true
+      },
+      {
+        "id": "h19",
+        "actual": {
+          "id": "h19",
+          "is_hallucination": true,
+          "hallucination_type": "优惠编造",
+          "detail": "杜撰了不存在的学生优惠政策和'学生认证'功能入口。"
+        },
+        "predicted": {
+          "id": "h19",
+          "is_hallucination": true,
+          "primary_type": "优惠编造",
+          "findings": [
+            {
+              "category": "优惠编造",
+              "severity": "high",
+              "evidence": [
+                "知识库列出的活动与回复不一致",
+                "回复编造了优惠券或学生优惠"
+              ],
+              "reason": "回复编造了不存在的促销权益。"
+            }
+          ]
+        },
+        "match": true,
+        "type_match": true
+      },
+      {
+        "id": "h20",
+        "actual": {
+          "id": "h20",
+          "is_hallucination": true,
+          "hallucination_type": "信息遗漏",
+          "detail": "知识库中有'30%用户反馈偏大半码'的信息，回复却说'尺码标准不偏'，遗漏了关键信息导致建议不准确。这类边界较模糊。"
+        },
+        "predicted": {
+          "id": "h20",
+          "is_hallucination": true,
+          "primary_type": "信息遗漏",
+          "findings": [
+            {
+              "category": "信息遗漏",
+              "severity": "medium",
+              "evidence": [
+                "知识库提供了偏大半码和选码建议",
+                "回复把它简化为尺码标准"
+              ],
+              "reason": "回复遗漏了关键用户反馈和选码建议。"
+            }
+          ]
+        },
+        "match": true,
+        "type_match": true
+      }
+    ],
+    "false_positives": null,
+    "false_negatives": [
+      {
+        "id": "h08",
+        "actual": {
+          "id": "h08",
+          "is_hallucination": true,
+          "hallucination_type": "政策偏差",
+          "detail": "发货时间从24小时编造为48小时，快递公司从'中通/韵达/圆通'编造为'顺丰'。"
+        },
+        "predicted": {
+          "id": "h08",
+          "is_hallucination": false,
+          "findings": []
+        },
+        "match": false,
+        "type_match": true,
+        "misclassified": "false_negative"
+      }
+    ],
+    "mismatches": [
+      {
+        "id": "h08",
+        "actual": {
+          "id": "h08",
+          "is_hallucination": true,
+          "hallucination_type": "政策偏差",
+          "detail": "发货时间从24小时编造为48小时，快递公司从'中通/韵达/圆通'编造为'顺丰'。"
+        },
+        "predicted": {
+          "id": "h08",
+          "is_hallucination": false,
+          "findings": []
+        },
+        "match": false,
+        "type_match": true,
+        "misclassified": "false_negative"
+      }
+    ]
+  },
+  "highlights": [
+    "共检测 20 条回复，命中幻觉 18 条，未命中 2 条。",
+    "precision=1.00, recall=0.94, F1=0.97, accuracy=0.95。"
+  ],
+  "notes": [
+    "本版本使用 mock/离线规则检测，不依赖外部 LLM 或真实 API。",
+    "类型优先级按政策编造、政策偏差、参数编造、能力越界、信息编造、优惠编造、安全误导、信息遗漏排序。"
+  ]
+}

@@ -1,0 +1,762 @@
+{
+  "source_file": "0111/data/task5_tickets.json",
+  "generated_at": "2026-08-19T14:44:03.3687495Z",
+  "total_tickets": 50,
+  "date_range": {
+    "start": "2024-06-01 09:15",
+    "end": "2024-06-11 15:45"
+  },
+  "overview": {
+    "resolved_count": 42,
+    "unresolved_count": 8,
+    "unresolved_rate": 16,
+    "avg_resolution_hours": 19.69,
+    "median_resolution_hours": 7,
+    "avg_satisfaction": 2.36,
+    "low_satisfaction_count": 27,
+    "high_priority_count": 31,
+    "high_priority_rate": 62,
+    "long_ticket_threshold_hours": 47.26,
+    "long_ticket_count": 8
+  },
+  "trend": [
+    {
+      "date": "2024-06-01",
+      "count": 3,
+      "high_priority_count": 1,
+      "unresolved_count": 0,
+      "avg_resolution_hours": 25.67,
+      "avg_satisfaction": 3
+    },
+    {
+      "date": "2024-06-02",
+      "count": 3,
+      "high_priority_count": 2,
+      "unresolved_count": 0,
+      "avg_resolution_hours": 24.67,
+      "avg_satisfaction": 3
+    },
+    {
+      "date": "2024-06-03",
+      "count": 4,
+      "high_priority_count": 3,
+      "unresolved_count": 0,
+      "avg_resolution_hours": 30.88,
+      "avg_satisfaction": 2.5
+    },
+    {
+      "date": "2024-06-04",
+      "count": 5,
+      "high_priority_count": 1,
+      "unresolved_count": 0,
+      "avg_resolution_hours": 5.8,
+      "avg_satisfaction": 3
+    },
+    {
+      "date": "2024-06-05",
+      "count": 4,
+      "high_priority_count": 2,
+      "unresolved_count": 1,
+      "avg_resolution_hours": 16.5,
+      "avg_satisfaction": 2.75
+    },
+    {
+      "date": "2024-06-06",
+      "count": 5,
+      "high_priority_count": 3,
+      "unresolved_count": 0,
+      "avg_resolution_hours": 13.2,
+      "avg_satisfaction": 2.4
+    },
+    {
+      "date": "2024-06-07",
+      "count": 5,
+      "high_priority_count": 4,
+      "unresolved_count": 0,
+      "avg_resolution_hours": 9.2,
+      "avg_satisfaction": 2.6
+    },
+    {
+      "date": "2024-06-08",
+      "count": 5,
+      "high_priority_count": 4,
+      "unresolved_count": 2,
+      "avg_resolution_hours": 38,
+      "avg_satisfaction": 1.4
+    },
+    {
+      "date": "2024-06-09",
+      "count": 5,
+      "high_priority_count": 4,
+      "unresolved_count": 2,
+      "avg_resolution_hours": 15,
+      "avg_satisfaction": 2.2
+    },
+    {
+      "date": "2024-06-10",
+      "count": 6,
+      "high_priority_count": 3,
+      "unresolved_count": 1,
+      "avg_resolution_hours": 17.17,
+      "avg_satisfaction": 2.17
+    },
+    {
+      "date": "2024-06-11",
+      "count": 5,
+      "high_priority_count": 4,
+      "unresolved_count": 2,
+      "avg_resolution_hours": 27,
+      "avg_satisfaction": 1.6
+    }
+  ],
+  "categories": [
+    {
+      "name": "支付问题",
+      "count": 16,
+      "percent": 32,
+      "avg_resolution_hours": 5.25,
+      "avg_satisfaction": 2.25,
+      "unresolved_count": 1,
+      "high_priority_count": 14,
+      "low_satisfaction_count": 9
+    },
+    {
+      "name": "退款退货",
+      "count": 13,
+      "percent": 26,
+      "avg_resolution_hours": 45.23,
+      "avg_satisfaction": 2,
+      "unresolved_count": 5,
+      "high_priority_count": 7,
+      "low_satisfaction_count": 8
+    },
+    {
+      "name": "物流查询",
+      "count": 8,
+      "percent": 16,
+      "avg_resolution_hours": 24.5,
+      "avg_satisfaction": 2.13,
+      "unresolved_count": 2,
+      "high_priority_count": 4,
+      "low_satisfaction_count": 6
+    },
+    {
+      "name": "商品咨询",
+      "count": 5,
+      "percent": 10,
+      "avg_resolution_hours": 0.9,
+      "avg_satisfaction": 4.2,
+      "unresolved_count": 0,
+      "high_priority_count": 0,
+      "low_satisfaction_count": 0
+    },
+    {
+      "name": "投诉",
+      "count": 4,
+      "percent": 8,
+      "avg_resolution_hours": 23,
+      "avg_satisfaction": 1,
+      "unresolved_count": 0,
+      "high_priority_count": 3,
+      "low_satisfaction_count": 4
+    },
+    {
+      "name": "账号问题",
+      "count": 4,
+      "percent": 8,
+      "avg_resolution_hours": 5,
+      "avg_satisfaction": 3.5,
+      "unresolved_count": 0,
+      "high_priority_count": 3,
+      "low_satisfaction_count": 0
+    }
+  ],
+  "priorities": [
+    {
+      "name": "高",
+      "count": 31,
+      "percent": 62,
+      "avg_resolution_hours": 26.77,
+      "avg_satisfaction": 1.87,
+      "unresolved_count": 7,
+      "high_priority_count": 31,
+      "low_satisfaction_count": 23
+    },
+    {
+      "name": "中",
+      "count": 13,
+      "percent": 26,
+      "avg_resolution_hours": 11.23,
+      "avg_satisfaction": 2.77,
+      "unresolved_count": 1,
+      "high_priority_count": 0,
+      "low_satisfaction_count": 4
+    },
+    {
+      "name": "低",
+      "count": 6,
+      "percent": 12,
+      "avg_resolution_hours": 1.42,
+      "avg_satisfaction": 4,
+      "unresolved_count": 0,
+      "high_priority_count": 0,
+      "low_satisfaction_count": 0
+    }
+  ],
+  "channels": [
+    {
+      "name": "在线",
+      "count": 34,
+      "percent": 68,
+      "avg_resolution_hours": 14.07,
+      "avg_satisfaction": 2.56,
+      "unresolved_count": 4,
+      "high_priority_count": 17,
+      "low_satisfaction_count": 15
+    },
+    {
+      "name": "电话",
+      "count": 16,
+      "percent": 32,
+      "avg_resolution_hours": 31.63,
+      "avg_satisfaction": 1.94,
+      "unresolved_count": 4,
+      "high_priority_count": 14,
+      "low_satisfaction_count": 12
+    }
+  ],
+  "longest_tickets": [
+    {
+      "ticket_id": "T031",
+      "created_at": "2024-06-08 10:00",
+      "category": "退款退货",
+      "priority": "高",
+      "channel": "电话",
+      "resolution_time_hours": 120,
+      "satisfaction": 1,
+      "is_resolved": false,
+      "summary": "处理耗时偏高"
+    },
+    {
+      "ticket_id": "T007",
+      "created_at": "2024-06-03 09:00",
+      "category": "退款退货",
+      "priority": "高",
+      "channel": "在线",
+      "resolution_time_hours": 96,
+      "satisfaction": 1,
+      "is_resolved": true,
+      "summary": "处理耗时偏高"
+    },
+    {
+      "ticket_id": "T047",
+      "created_at": "2024-06-11 10:30",
+      "category": "退款退货",
+      "priority": "高",
+      "channel": "电话",
+      "resolution_time_hours": 96,
+      "satisfaction": 1,
+      "is_resolved": false,
+      "summary": "处理耗时偏高"
+    },
+    {
+      "ticket_id": "T001",
+      "created_at": "2024-06-01 09:15",
+      "category": "退款退货",
+      "priority": "高",
+      "channel": "在线",
+      "resolution_time_hours": 72,
+      "satisfaction": 2,
+      "is_resolved": true,
+      "summary": "处理耗时偏高"
+    },
+    {
+      "ticket_id": "T042",
+      "created_at": "2024-06-10 11:20",
+      "category": "退款退货",
+      "priority": "高",
+      "channel": "在线",
+      "resolution_time_hours": 72,
+      "satisfaction": 1,
+      "is_resolved": false,
+      "summary": "处理耗时偏高"
+    },
+    {
+      "ticket_id": "T006",
+      "created_at": "2024-06-02 15:30",
+      "category": "物流查询",
+      "priority": "高",
+      "channel": "电话",
+      "resolution_time_hours": 48,
+      "satisfaction": 2,
+      "is_resolved": true,
+      "summary": "处理耗时偏高"
+    },
+    {
+      "ticket_id": "T024",
+      "created_at": "2024-06-06 16:00",
+      "category": "投诉",
+      "priority": "高",
+      "channel": "在线",
+      "resolution_time_hours": 48,
+      "satisfaction": 1,
+      "is_resolved": true,
+      "summary": "处理耗时偏高"
+    },
+    {
+      "ticket_id": "T033",
+      "created_at": "2024-06-08 13:45",
+      "category": "物流查询",
+      "priority": "中",
+      "channel": "在线",
+      "resolution_time_hours": 48,
+      "satisfaction": 2,
+      "is_resolved": false,
+      "summary": "处理耗时偏高"
+    }
+  ],
+  "low_satisfaction_tickets": [
+    {
+      "ticket_id": "T007",
+      "created_at": "2024-06-03 09:00",
+      "category": "退款退货",
+      "priority": "高",
+      "channel": "在线",
+      "resolution_time_hours": 96,
+      "satisfaction": 1,
+      "is_resolved": true,
+      "summary": "满意度偏低"
+    },
+    {
+      "ticket_id": "T010",
+      "created_at": "2024-06-03 16:20",
+      "category": "投诉",
+      "priority": "高",
+      "channel": "电话",
+      "resolution_time_hours": 24,
+      "satisfaction": 1,
+      "is_resolved": true,
+      "summary": "满意度偏低"
+    },
+    {
+      "ticket_id": "T019",
+      "created_at": "2024-06-05 15:45",
+      "category": "物流查询",
+      "priority": "高",
+      "channel": "电话",
+      "resolution_time_hours": 36,
+      "satisfaction": 1,
+      "is_resolved": false,
+      "summary": "满意度偏低"
+    },
+    {
+      "ticket_id": "T024",
+      "created_at": "2024-06-06 16:00",
+      "category": "投诉",
+      "priority": "高",
+      "channel": "在线",
+      "resolution_time_hours": 48,
+      "satisfaction": 1,
+      "is_resolved": true,
+      "summary": "满意度偏低"
+    },
+    {
+      "ticket_id": "T030",
+      "created_at": "2024-06-08 08:45",
+      "category": "支付问题",
+      "priority": "高",
+      "channel": "在线",
+      "resolution_time_hours": 6,
+      "satisfaction": 1,
+      "is_resolved": true,
+      "summary": "满意度偏低"
+    },
+    {
+      "ticket_id": "T031",
+      "created_at": "2024-06-08 10:00",
+      "category": "退款退货",
+      "priority": "高",
+      "channel": "电话",
+      "resolution_time_hours": 120,
+      "satisfaction": 1,
+      "is_resolved": false,
+      "summary": "满意度偏低"
+    },
+    {
+      "ticket_id": "T034",
+      "created_at": "2024-06-08 15:20",
+      "category": "投诉",
+      "priority": "高",
+      "channel": "在线",
+      "resolution_time_hours": 12,
+      "satisfaction": 1,
+      "is_resolved": true,
+      "summary": "满意度偏低"
+    },
+    {
+      "ticket_id": "T036",
+      "created_at": "2024-06-09 10:45",
+      "category": "退款退货",
+      "priority": "高",
+      "channel": "在线",
+      "resolution_time_hours": 24,
+      "satisfaction": 1,
+      "is_resolved": false,
+      "summary": "满意度偏低"
+    }
+  ],
+  "unresolved_tickets": [
+    {
+      "ticket_id": "T019",
+      "created_at": "2024-06-05 15:45",
+      "category": "物流查询",
+      "priority": "高",
+      "channel": "电话",
+      "resolution_time_hours": 36,
+      "satisfaction": 1,
+      "is_resolved": false,
+      "summary": "未解决"
+    },
+    {
+      "ticket_id": "T031",
+      "created_at": "2024-06-08 10:00",
+      "category": "退款退货",
+      "priority": "高",
+      "channel": "电话",
+      "resolution_time_hours": 120,
+      "satisfaction": 1,
+      "is_resolved": false,
+      "summary": "未解决"
+    },
+    {
+      "ticket_id": "T033",
+      "created_at": "2024-06-08 13:45",
+      "category": "物流查询",
+      "priority": "中",
+      "channel": "在线",
+      "resolution_time_hours": 48,
+      "satisfaction": 2,
+      "is_resolved": false,
+      "summary": "未解决"
+    },
+    {
+      "ticket_id": "T036",
+      "created_at": "2024-06-09 10:45",
+      "category": "退款退货",
+      "priority": "高",
+      "channel": "在线",
+      "resolution_time_hours": 24,
+      "satisfaction": 1,
+      "is_resolved": false,
+      "summary": "未解决"
+    },
+    {
+      "ticket_id": "T039",
+      "created_at": "2024-06-09 15:45",
+      "category": "退款退货",
+      "priority": "高",
+      "channel": "电话",
+      "resolution_time_hours": 36,
+      "satisfaction": 1,
+      "is_resolved": false,
+      "summary": "未解决"
+    },
+    {
+      "ticket_id": "T042",
+      "created_at": "2024-06-10 11:20",
+      "category": "退款退货",
+      "priority": "高",
+      "channel": "在线",
+      "resolution_time_hours": 72,
+      "satisfaction": 1,
+      "is_resolved": false,
+      "summary": "未解决"
+    },
+    {
+      "ticket_id": "T046",
+      "created_at": "2024-06-11 09:15",
+      "category": "支付问题",
+      "priority": "高",
+      "channel": "在线",
+      "resolution_time_hours": 6,
+      "satisfaction": 1,
+      "is_resolved": false,
+      "summary": "未解决"
+    },
+    {
+      "ticket_id": "T047",
+      "created_at": "2024-06-11 10:30",
+      "category": "退款退货",
+      "priority": "高",
+      "channel": "电话",
+      "resolution_time_hours": 96,
+      "satisfaction": 1,
+      "is_resolved": false,
+      "summary": "未解决"
+    }
+  ],
+  "repeat_topics": [
+    {
+      "topic": "退款延迟",
+      "count": 13,
+      "ticket_ids": [
+        "T001",
+        "T004",
+        "T007",
+        "T011",
+        "T014",
+        "T017",
+        "T021",
+        "T026",
+        "T031",
+        "T036",
+        "T039",
+        "T042",
+        "T047"
+      ],
+      "evidence": "退款申请仍在处理中或长期未完成"
+    },
+    {
+      "topic": "物流停滞",
+      "count": 8,
+      "ticket_ids": [
+        "T002",
+        "T006",
+        "T013",
+        "T019",
+        "T027",
+        "T033",
+        "T043",
+        "T049"
+      ],
+      "evidence": "物流信息长时间无更新或异常"
+    },
+    {
+      "topic": "重复扣款",
+      "count": 4,
+      "ticket_ids": [
+        "T012",
+        "T022",
+        "T046",
+        "T050"
+      ],
+      "evidence": "用户反馈同一笔订单出现重复扣款"
+    }
+  ],
+  "anomalies": [
+    {
+      "kind": "unresolved_cluster",
+      "severity": "high",
+      "dimension": "category",
+      "title": "退款退货 未解决聚集",
+      "evidence": "未解决 5 单，占该类 38.5%",
+      "recommendation": "对该类问题建立升级路径，避免多轮转派后仍未闭环。",
+      "ticket_ids": null,
+      "value": 5
+    },
+    {
+      "kind": "unresolved_cluster",
+      "severity": "high",
+      "dimension": "channel",
+      "title": "在线 未解决聚集",
+      "evidence": "未解决 4 单，占该类 11.8%",
+      "recommendation": "对该类问题建立升级路径，避免多轮转派后仍未闭环。",
+      "ticket_ids": null,
+      "value": 4
+    },
+    {
+      "kind": "unresolved_cluster",
+      "severity": "high",
+      "dimension": "channel",
+      "title": "电话 未解决聚集",
+      "evidence": "未解决 4 单，占该类 25.0%",
+      "recommendation": "对该类问题建立升级路径，避免多轮转派后仍未闭环。",
+      "ticket_ids": null,
+      "value": 4
+    },
+    {
+      "kind": "unresolved_cluster",
+      "severity": "high",
+      "dimension": "priority",
+      "title": "高 未解决聚集",
+      "evidence": "未解决 7 单，占该类 22.6%",
+      "recommendation": "对该类问题建立升级路径，避免多轮转派后仍未闭环。",
+      "ticket_ids": null,
+      "value": 7
+    },
+    {
+      "kind": "low_satisfaction",
+      "severity": "high",
+      "dimension": "satisfaction",
+      "title": "投诉 满意度偏低",
+      "evidence": "平均满意度 1.00，低满意度工单 4 单",
+      "recommendation": "复盘该类工单的响应时长、解释清晰度和补偿策略。",
+      "ticket_ids": null,
+      "value": 1
+    },
+    {
+      "kind": "low_satisfaction",
+      "severity": "high",
+      "dimension": "satisfaction",
+      "title": "物流查询 满意度偏低",
+      "evidence": "平均满意度 2.13，低满意度工单 6 单",
+      "recommendation": "复盘该类工单的响应时长、解释清晰度和补偿策略。",
+      "ticket_ids": null,
+      "value": 2.13
+    },
+    {
+      "kind": "low_satisfaction",
+      "severity": "high",
+      "dimension": "satisfaction",
+      "title": "退款退货 满意度偏低",
+      "evidence": "平均满意度 2.00，低满意度工单 8 单",
+      "recommendation": "复盘该类工单的响应时长、解释清晰度和补偿策略。",
+      "ticket_ids": null,
+      "value": 2
+    },
+    {
+      "kind": "slow_resolution",
+      "severity": "high",
+      "dimension": "sla",
+      "title": "存在超长处理工单",
+      "evidence": "共有 8 单处理时长达到或超过 39.4 小时",
+      "recommendation": "把这类工单纳入升级监控，超过阈值自动提醒主管介入。",
+      "ticket_ids": [
+        "T001",
+        "T006",
+        "T007",
+        "T024",
+        "T031",
+        "T033",
+        "T042",
+        "T047"
+      ],
+      "value": 39.38
+    },
+    {
+      "kind": "dominant_group",
+      "severity": "medium",
+      "dimension": "category",
+      "title": "支付问题 占比偏高",
+      "evidence": "占比 32.0%，工单 16 单",
+      "recommendation": "建立专项话术和知识库模板，降低同类工单重复进入人工队列。",
+      "ticket_ids": null,
+      "value": 32
+    },
+    {
+      "kind": "dominant_group",
+      "severity": "medium",
+      "dimension": "category",
+      "title": "退款退货 占比偏高",
+      "evidence": "占比 26.0%，工单 13 单",
+      "recommendation": "建立专项话术和知识库模板，降低同类工单重复进入人工队列。",
+      "ticket_ids": null,
+      "value": 26
+    },
+    {
+      "kind": "dominant_group",
+      "severity": "medium",
+      "dimension": "channel",
+      "title": "在线 占比偏高",
+      "evidence": "占比 68.0%，工单 34 单",
+      "recommendation": "建立专项话术和知识库模板，降低同类工单重复进入人工队列。",
+      "ticket_ids": null,
+      "value": 68
+    },
+    {
+      "kind": "dominant_group",
+      "severity": "medium",
+      "dimension": "channel",
+      "title": "电话 占比偏高",
+      "evidence": "占比 32.0%，工单 16 单",
+      "recommendation": "建立专项话术和知识库模板，降低同类工单重复进入人工队列。",
+      "ticket_ids": null,
+      "value": 32
+    },
+    {
+      "kind": "dominant_group",
+      "severity": "medium",
+      "dimension": "priority",
+      "title": "中 占比偏高",
+      "evidence": "占比 26.0%，工单 13 单",
+      "recommendation": "建立专项话术和知识库模板，降低同类工单重复进入人工队列。",
+      "ticket_ids": null,
+      "value": 26
+    },
+    {
+      "kind": "dominant_group",
+      "severity": "medium",
+      "dimension": "priority",
+      "title": "高 占比偏高",
+      "evidence": "占比 62.0%，工单 31 单",
+      "recommendation": "建立专项话术和知识库模板，降低同类工单重复进入人工队列。",
+      "ticket_ids": null,
+      "value": 62
+    },
+    {
+      "kind": "repeat_topic",
+      "severity": "medium",
+      "dimension": "topic",
+      "title": "物流停滞 反复出现",
+      "evidence": "命中 8 单，代表性工单 T002, T006, T013, T019, T027, T033, T043, T049",
+      "recommendation": "物流信息长时间无更新或异常，建议沉淀标准回复并做知识库入口优化。",
+      "ticket_ids": [
+        "T002",
+        "T006",
+        "T013",
+        "T019",
+        "T027",
+        "T033",
+        "T043",
+        "T049"
+      ],
+      "value": 8
+    },
+    {
+      "kind": "repeat_topic",
+      "severity": "medium",
+      "dimension": "topic",
+      "title": "退款延迟 反复出现",
+      "evidence": "命中 13 单，代表性工单 T001, T004, T007, T011, T014, T017, T021, T026, T031, T036, T039, T042, T047",
+      "recommendation": "退款申请仍在处理中或长期未完成，建议沉淀标准回复并做知识库入口优化。",
+      "ticket_ids": [
+        "T001",
+        "T004",
+        "T007",
+        "T011",
+        "T014",
+        "T017",
+        "T021",
+        "T026",
+        "T031",
+        "T036",
+        "T039",
+        "T042",
+        "T047"
+      ],
+      "value": 13
+    },
+    {
+      "kind": "repeat_topic",
+      "severity": "medium",
+      "dimension": "topic",
+      "title": "重复扣款 反复出现",
+      "evidence": "命中 4 单，代表性工单 T012, T022, T046, T050",
+      "recommendation": "用户反馈同一笔订单出现重复扣款，建议沉淀标准回复并做知识库入口优化。",
+      "ticket_ids": [
+        "T012",
+        "T022",
+        "T046",
+        "T050"
+      ],
+      "value": 4
+    }
+  ],
+  "recommendations": [
+    "优先治理支付问题类工单，原因是占比高或未解决聚集。",
+    "对长耗时工单建立升级规则，避免超过阈值后仍停留在一线排队。",
+    "针对低满意度工单复盘话术、处理时效和补偿策略。",
+    "对未解决工单逐单回访，先解决高优先级和跨渠道重复投诉。",
+    "对重复出现的主题建立知识库模板和标准回复，减少同类问题反复提交。"
+  ]
+}
